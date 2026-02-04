@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Invoice</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      padding: 30px;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      width: 600px;
+      text-align: center;
+    }
+
+    table {
+      width: 50px;
+      margin-top: 20px;
+    }
+
+    th {
+      background:gray;
+      text-align:center
+    }
+
+    td {
+      padding: 12px;
+    }
+
+    button {
+      background: blue;
+      cursor: pointer;
+    }
+    @media print {
+
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  table {
+    width: 80%;
+  }
+  th {
+    background-color: gray;
+    text-align: center;
+  }
+  
+}
+
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>Company-Invoice</h1>
+
+    <p>
+      <b>From:</b> My Company<br>
+      deepanshu@email.com
+    </p>
+
+    <p>
+      <b>Invoice #:</b> 12345<br>
+      <b>Date:</b> 04 Feb 2026
+    </p>
+
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Price</th>
+        <th>Total</th>
+      </tr>
+
+      <tr>
+        <td>Web Design</td>
+        <td>1</td>
+        <td>Rs.5000</td>
+        <td>Rs.5000</td>
+      </tr>
+
+      <tr>
+        <td>Hosting</td>
+        <td>1</td>
+        <td>Rs.1000</td>
+        <td>Rs.1000</td>
+      </tr>
+    </table>
+
+    <p><b>Grand Total: $600</b></p>
+
+    <button>Print Invoice</button>
+  </div>
+
+</body>
+</html>

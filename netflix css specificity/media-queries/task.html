@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Boxes</title>
+
+  <style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: ruby-text;
+  flex-wrap: wrap;   
+  gap: 16px;
+}
+
+/* Desktop (default): all boxes */
+.box {
+  width: 25%;  
+  margin: 8px;
+}
+
+.box img {
+  width: 100%;
+  display: flex;
+  border-radius: 8px;
+ 
+}
+
+/* Tablet: 2 boxes per row */
+@media (min-width: 481px) and (max-width: 768px) {
+  .box {
+    width: 50%;
+     flex-wrap: wrap;
+   
+  }
+}
+
+/* Mobile: 1 box per row */
+@media (max-width: 480px) {
+  .box {
+    width: 100%;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="box"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/kfrbfccb6ovr5atgu07f" alt=""></div>
+    <div class="box"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/kfrbfccb6ovr5atgu07f" alt=""></div>
+    <div class="box"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/kfrbfccb6ovr5atgu07f" alt=""></div>
+    <div class="box"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/kfrbfccb6ovr5atgu07f" alt=""></div>
+    <div class="box"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/kfrbfccb6ovr5atgu07f" alt=""></div>
+    <div class="box"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/kfrbfccb6ovr5atgu07f" alt=""></div>
+    <div class="box"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/kfrbfccb6ovr5atgu07f" alt=""></div> 
+  </div>
+
+</body>
+</html>
